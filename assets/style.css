@@ -40,6 +40,9 @@ h2.sec img { width:32px; height:32px; border-radius:50%; object-fit:cover; objec
 .muse-talk img { width:40px; height:40px; border-radius:50%; object-fit:cover; object-position:top; flex:none; }
 .muse-talk .talk { background:#eaf5fd; border:1px solid #bcdcf5; border-radius:12px; padding:8px 12px; font-size:13px; color:#23404f; }
 .stamp-box { display:flex; gap:14px; align-items:center; }
+.stamp-card { padding:0; overflow:hidden; }
+.stamp-card .stamp-box { padding:16px; }
+.line-band { background:#06C755; color:#fff; font-weight:700; font-size:14px; letter-spacing:.12em; text-align:center; padding:8px 16px; }
 .stamp-box img { width:72px; height:72px; border-radius:50%; object-fit:cover; object-position:top; flex:none; }
 .stamp-box p { font-size:13.5px; color:#43545f; }
 .profile { display:flex; gap:13px; align-items:flex-start; }
